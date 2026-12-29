@@ -19,6 +19,13 @@ export default function PrivacyPolicy() {
           Back to Home
         </Link>
         
+        <nav aria-label="App privacy policies" className="mb-6 rounded-lg border bg-muted/30 p-4">
+          <p className="text-sm text-muted-foreground">Looking for the Sleep Timer privacy policy?</p>
+          <a href="/sleeptimer-privacy.html" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
+            Sleep Timer Privacy Policy / Chính sách quyền riêng tư
+          </a>
+        </nav>
+
         <Card className="p-8 shadow-lg">
           <div className="text-center mb-12">
             <h1 className="text-4xl font-bold mb-4 text-primary">Privacy Policy</h1>
